@@ -1,0 +1,16 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# data, checkpoints and outputs live in store/
+/store
+/logs
+/wandb
+
+# editors and OS
+.DS_Store
+.idea/
+.vscode/
+.ipynb_checkpoints/
