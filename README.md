@@ -195,13 +195,13 @@ Background preservation, PSNR outside the edit mask in dB (higher is better):
 | | Runs | MagicBrush (517 edits) | PIE-Bench++ (171 edits) |
 |---|---|---|---|
 | Base (no training) | | 23.29 | 22.37 |
-| Flow-GRPO | seed 1, update 40 | 24.02 | 23.16 |
-| Box@all | seed 1, update 40 | 23.93 | 22.95 |
-| Box@dec | seed 1, update 280 | 24.14 | 23.01 |
-| Wrong kernel | seed 1, update 280 | 25.09 | 23.08 |
-| Per-token control | seeds 1, 2, 6, update 280 | 24.60 | 23.72 |
-| 3×3@dec | seeds 1, 2, 6, update 280 | 25.79 | 24.57 |
-| **KAFE** | seeds 1, 2, 6, update 280 | **26.32** | **25.64** |
+| Flow-GRPO | update 40 | 24.02 | 23.16 |
+| Box@all | update 40 | 23.93 | 22.95 |
+| Box@dec | update 280 | 24.14 | 23.01 |
+| Wrong kernel | update 280 | 25.09 | 23.08 |
+| Per-token control | update 280 | 24.60 | 23.72 |
+| 3×3@dec | update 280 | 25.79 | 24.57 |
+| **KAFE** | update 280 | **26.32** | **25.64** |
 
 PIE-Bench++ uses the seed-1 checkpoint for every arm. `python scripts/eval/tables.py` prints all metrics and intervals.
 
