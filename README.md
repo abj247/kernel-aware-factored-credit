@@ -2,8 +2,6 @@
 
 **KAFE: Kernel-Aware Factored Credit for Editing**
 
-Abhishek Jha, Srirupa Datta · New York University
-
 <p align="center"><img src="assets/teaser.png" width="90%"></p>
 <p align="center"><em>A local edit can change content outside the requested region. KAFE trains the editor to leave it alone.</em></p>
 
